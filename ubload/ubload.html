@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>  <title>إضافة كتاب جديد</title>
+  <link rel="stylesheet" href="صفحة رفع الملفات .css">
+
+</head>
+
+
+
+<body>
+  <h1>إضافة كتاب جديد</h1>
+
+  <form id="addBook">
+
+    <label for="bookTitle">اسم الكتاب</label>
+    <input type="text" id="bookTitle" placeholder="أدخل اسم الكتاب..." required>
+
+
+
+  <label for="bookCategory">نوع / قسم الكتاب</label>
+<select id="bookCategory" required>
+
+  <option value="" selected disabled>اختر نوع الكتاب...</option>
+  <option value="1">كتب الأدب</option>
+  <option value="2">الطب والصحة</option>
+  <option value="3">كتب دينية</option>
+  <option value="4">كتب للأطفال</option>
+  <option value="5">تطوير الذات</option>
+  <option value="6">روايات</option>
+  <option value="7">تاريخ</option>
+  <option value="8">علوم وتكنولوجيا</option>
+
+</select>
+
+
+
+<label for="OPrice">السعر الأصلي للكتاب:</label>
+<input type="number" id="OPrice" placeholder="أدخل السعر الأصلي..." min="0" required>
+<span>دينار</span>
+
+
+
+<label for="sPrice">السعر المطلوب للشراء</label>
+<input type="number" id="sPrice"  min="0" required>
+<span>دينار</span>
+
+
+
+<label for="bookImage">صورة غلاف الكتاب</label>
+<input type="file" id="bookImage" accept="image/*" required>
+    <button type="submit">تحميل الكتاب</button>
+
+
+
+
+
+  </form>
+</body>
+
+<script src="upload.js"></script>

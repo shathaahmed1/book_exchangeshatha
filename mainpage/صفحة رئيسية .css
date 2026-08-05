@@ -1,0 +1,119 @@
+h2{
+color: red;
+
+
+ text-align: center;
+ margin-top: 50px;
+margin-bottom: 50px;
+
+}
+
+
+
+
+
+h2 {
+  color: #2c3e50; 
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 10px; 
+  font-weight: bold;
+}
+
+/*  لحتى اضيف قبل العنوان*/
+h2::before {
+  content: "📖 ";
+  margin-left: 8px;
+}
+
+
+
+.beginthepage {
+  display: flex;
+  flex-direction: row-reverse; 
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff; 
+}
+
+.beginthepage .text {
+  flex: 1;
+  text-align: right; 
+}
+
+
+.beginthepage .image {
+  flex: 1;
+  text-align: center;
+}
+
+.beginthepage .image img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+
+.beginthepage .text h1 {
+  color: #2c3e50;
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.beginthepage .text p {
+  color: #555555;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #f5e6ca; 
+  color: #b71c1c; 
+}
+
+
+
+.card-img-wrapper {
+  height: 220px;
+  background-color: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.card-img-top {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.15));
+}
+
+/* حركة  لما يمر الماوس فوق الكارد */
+.card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+
+
+
